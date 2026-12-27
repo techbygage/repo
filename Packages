@@ -41,15 +41,15 @@ Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
 Name: AppSync Unified
 
 Package: io.github.techbygage.glass27
-Version: 1.0
+Version: 1.1
 Architecture: iphoneos-arm
 Maintainer: TechByGage
 Depends: winterboard
-Filename: debs/glass27_1.0_iphoneos-arm.deb
-Size: 509886
-MD5sum: 0422af9c43965e3764f89b2f83137ab8
-SHA1: ca0504e92d1b3efa1c1e9df55758cababb1ed546
-SHA256: 253159bc7619d76a68e88fa369c3f74f451525a0989c771644cec61620a1a63d
+Filename: debs/glass27_1.1_iphoneos-arm.deb
+Size: 579718
+MD5sum: 709fb11136ae16717422ef0b858fd2fb
+SHA1: 8a95d1166c1cb572efbc587307a3b01f39d99b7f
+SHA256: ea38361d0d4d94ad2d822e1e9e672009f19c8241f7b76db324bd311b3b984f4f
 Section: Themes
 Description: A glassy wallpaper and icon theme for WinterBoard.
 Author: TechByGage
