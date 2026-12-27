@@ -41,21 +41,6 @@ Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
 Name: AppSync Unified
 
 Package: io.github.techbygage.glass27
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: TechByGage
-Depends: winterboard
-Filename: debs/glass27_1.0_iphoneos-arm.deb
-Size: 509886
-MD5sum: 0422af9c43965e3764f89b2f83137ab8
-SHA1: ca0504e92d1b3efa1c1e9df55758cababb1ed546
-SHA256: 253159bc7619d76a68e88fa369c3f74f451525a0989c771644cec61620a1a63d
-Section: Themes
-Description: A glassy wallpaper and icon theme for WinterBoard.
-Author: TechByGage
-Name: Glass 27
-
-Package: io.github.techbygage.glass27
 Version: 1.1
 Architecture: iphoneos-arm
 Maintainer: TechByGage
@@ -71,16 +56,16 @@ Author: TechByGage
 Name: Glass 27
 
 Package: io.github.techbygage.swipebar
-Version: 0.1
+Version: 0.3
 Architecture: iphoneos-arm
 Maintainer: TechByGage
-Installed-Size: 44
+Installed-Size: 60
 Depends: mobilesubstrate, preferenceloader, firmware (>= 5.0), firmware (<< 7.0)
-Filename: debs/swipebar_0.1_iphoneos-arm.deb
-Size: 4480
-MD5sum: 0ee11d51903526b3aaab76c2695955e3
-SHA1: fd3daf3605bc16d3d3dbf84800bf03e9c95d97c4
-SHA256: 417c228534409a701d3ce7fc3a2903c1b0b83dabd4de959520aa52b96baac9de
+Filename: debs/swipebar_0.3_iphoneos-arm.deb
+Size: 16144
+MD5sum: 8cad72eb47419a1dd827349106b05ec9
+SHA1: 7b7f7d632e6101bdd0fc7060f85c6c5a1553d376
+SHA256: 4ae8d41499fd389440ab470c094dafb9b27ef03a90eb7fe38db618fa85542f1e
 Section: Tweaks
 Description: Swipe-up gestures and a home bar for older iOS.
 Author: TechByGage
