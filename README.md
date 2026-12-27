@@ -23,7 +23,7 @@ Most tweaks featured in this project are sourced from:
 
 ### Support & Takedown Requests
 
-If you are a developer or copyright holder and would like to request attribution corrections, report an issue, or request the removal of content, please contact:
+If you are a developer or copyright holder and would like to request attribution corrections, report an issue, add a tweak, or request the removal of content, or anything else feel free to reach out contact:
 
 [**techbygage@gmail.com**](mailto\:techbygage@gmail.com)
 
