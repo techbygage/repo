@@ -1,1 +1,1 @@
-# techbygage.github.io-repo
+# techbygage.github.io/repo
