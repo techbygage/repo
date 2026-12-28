@@ -57,11 +57,11 @@ Author: TechByGage
 Maintainer: TechByGage
 Description: Swipe-up gestures and a home bar for older iOS.
 Architecture: iphoneos-arm
-Version: 0.9
-Installed-Size: 144
-Filename: debs/swipebar_0.9_iphoneos-arm.deb
-Size: 26574
-MD5sum: 4074df5f7b4dc44963da58cafa28cce1
-SHA1: 0d73960c0f0760cedafcff1f44d1d31def688332
-SHA256: 396842edb0aff9f85f83f495fcbed29f1c21faa901fcbed5b2e2039bd4153b42
+Version: 1.2
+Installed-Size: 160
+Filename: debs/swipebar_1.2_iphoneos-arm.deb
+Size: 29496
+MD5sum: d8d7198c748668d35c5e9faf14748dee
+SHA1: ffbc29345c1667d6c6812946552a66fcbc968d8c
+SHA256: 49ffbd7603248ebe4107f75ba5923728ce8393b48f65381c192ec51f8b6affa7
 
