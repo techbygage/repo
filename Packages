@@ -54,113 +54,113 @@ SHA256: b90ade96d86d97e6afe38e46f6f059c2defd82d7130bed2ef0776e6ca2cf387e
 
 Package: io.github.techbygage.glass27
 Name: Glass27 Light
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27_1.9_iphoneos-arm.deb
-Size: 4109310
-MD5sum: 93e9586e9a60c7a92d852828f1fc65db
-SHA1: 44a00c9c3163d4cded65f2a5bd3812f0cada7aa0
-SHA256: 208f0917bd14a6fd2eb36717c19309463e072075c7eb816647ebb60ff8de839a
+Filename: debs/io.github.techbygage.glass27_2.1_iphoneos-arm.deb
+Size: 5616608
+MD5sum: de760aad07673079268d74b6d1e8defd
+SHA1: 9e56219ebcb69c06886c0d762c41e1fda18923d6
+SHA256: 29728aca9347cd38ab093bbe9bd7ff8f56947481f420a68a737749999d39e9bd
 
 Package: io.github.techbygage.glass27
 Name: Glass27 Light
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm64
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27_1.9_iphoneos-arm64.deb
-Size: 4109812
-MD5sum: 75ab12b14cfc5a58d85737f68dfd0f68
-SHA1: 0a0fbd87bf554bb02c7a62a5b723d5c37f73c402
-SHA256: 500d064e4ca09f9001da82f9c8024845f06d6dd3490bbe8bd048404d3d547f9b
+Filename: debs/io.github.techbygage.glass27_2.1_iphoneos-arm64.deb
+Size: 5617140
+MD5sum: 8806e846f5af426f5a2cb063728ac3a3
+SHA1: a8e1784e219acac908891dc5f2ac85fc9ee82407
+SHA256: 091253d54c1ace0714fe3b95ec5b9a38716e8e085e94189008013179d8658007
 
 Package: io.github.techbygage.glass27.dark
 Name: Glass27 Dark
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.dark_1.9_iphoneos-arm.deb
-Size: 4109700
-MD5sum: 13e7cba0fdef15ca5426f420268febee
-SHA1: f4acc45267050f4cc927d3272d59a94455beace8
-SHA256: aa6510a1ad38cc35e605b56ded891ec6148ac3a677eae351c9c20f02aa23408b
+Filename: debs/io.github.techbygage.glass27.dark_2.1_iphoneos-arm.deb
+Size: 5663540
+MD5sum: 524a54d918c558686545d66679934ff5
+SHA1: 161aced65a911ce099caaf5684627a8030751016
+SHA256: bd0edb61739a6c8e2875aeb43efac8edac8c49569c515768630ca7aa29db94ff
 
 Package: io.github.techbygage.glass27.dark
 Name: Glass27 Dark
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm64
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.dark_1.9_iphoneos-arm64.deb
-Size: 4110102
-MD5sum: 4a4cd66b0a6fc23f331c34a5708b6cea
-SHA1: 9555e4bb46ffd0a8938e8fbb70659a7b14d482fa
-SHA256: e029a96d78c037a1164763e730ce65417aeeae372ce7fa2e7409d205558c8335
+Filename: debs/io.github.techbygage.glass27.dark_2.1_iphoneos-arm64.deb
+Size: 5663882
+MD5sum: 9423f99545b4f2be5ac255c9d4afd530
+SHA1: 369bc32f9dfe6d8fd0636b38a579ba7746377ff6
+SHA256: effd808ce507dc648a778257d0cfc657a1aeecfa4d721a77295934e4ecd06f5c
 
 Package: io.github.techbygage.glass27.clearlight
 Name: Glass27 Clear Light
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.clearlight_1.9_iphoneos-arm.deb
-Size: 2968582
-MD5sum: 0720116332b106e6be72094d0f0194cb
-SHA1: 923709900d0cb3d257e3a45f4dd1e640d42b693c
-SHA256: 31a07ead8c68d7543638cfcf7ac43c583390c98083b728041239261d4979bab3
+Filename: debs/io.github.techbygage.glass27.clearlight_2.1_iphoneos-arm.deb
+Size: 3307362
+MD5sum: 16fbcb065953910f136937c1eff62e55
+SHA1: 9ba7fd38faa5e16ae2a2b5737662b1201b296d6c
+SHA256: 0e4b028ff8aa81f2116724b4d25a4f6eb38a72b1b7c16881ee30982b8c44d62b
 
 Package: io.github.techbygage.glass27.clearlight
 Name: Glass27 Clear Light
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm64
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.clearlight_1.9_iphoneos-arm64.deb
-Size: 2969510
-MD5sum: 9e586c4a82213bbd873e62450787b14b
-SHA1: ea2f7f768f99a099e95438dfa007f2e31ad549cd
-SHA256: d337fd9f35b86efea18c9a49d471dbd1b16fde547a5ee630c205ffbdae339019
+Filename: debs/io.github.techbygage.glass27.clearlight_2.1_iphoneos-arm64.deb
+Size: 3308296
+MD5sum: 582c8b5e71c063fdf28af9cb964ca9a1
+SHA1: cac2fce2100c93e7675b0489396997a843296f10
+SHA256: 49b4cc10e9450fc0b4a4c231ee22ca1333072d0213a25af263ab3c1acd993b3e
 
 Package: io.github.techbygage.glass27.cleardark
 Name: Glass27 Clear Dark
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.cleardark_1.9_iphoneos-arm.deb
-Size: 3873996
-MD5sum: 444d021c0b73fb67963390548571285b
-SHA1: 63c68c0bbffe36bd6b8c95c285d6a290a4eeb3f8
-SHA256: a50fc87e149cbb978f55b3f3fba2df7dae19c58eefdcb28014d82dd383fc5ea1
+Filename: debs/io.github.techbygage.glass27.cleardark_2.1_iphoneos-arm.deb
+Size: 4472862
+MD5sum: a8b8a4cadcee1214276d2db727315fe6
+SHA1: 92e0f3d74e9fd2823b3ed144ee65c0317302da04
+SHA256: a835b355d780fc9de5cefdf28f1ecd6a83de1ee5cc9d8e1f36a954d7595845c0
 
 Package: io.github.techbygage.glass27.cleardark
 Name: Glass27 Clear Dark
-Version: 1.9
+Version: 2.1
 Architecture: iphoneos-arm64
 Section: Themes
 Author: TechByGage
 Maintainer: TechByGage
 Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.cleardark_1.9_iphoneos-arm64.deb
-Size: 3874836
-MD5sum: f902b45430859a829fcad639f4e4178c
-SHA1: 54136d796aa43e936d0e870d53041a1e23dd5869
-SHA256: 2115b7c1067d9f03cd11d5f0aeca16d637a5d27932cfda08b59019775138c6c1
+Filename: debs/io.github.techbygage.glass27.cleardark_2.1_iphoneos-arm64.deb
+Size: 4473724
+MD5sum: 959534af23767b347bf3d00accf4e7f0
+SHA1: ddaaa6e43ea47176b9e348a54335750753af0af0
+SHA256: e4b16046b3e9845a49e5bb9d1fc7cc2ae72fd0db343a238e892682550e935264
 
