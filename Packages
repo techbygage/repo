@@ -1,40 +1,156 @@
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Homepage: https://cydia.akemi.ai/
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
 Package: ai.akemi.appsyncunified
-Version: 116.0
+Name: AppSync Unified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
 Architecture: iphoneos-arm64
-Maintainer: Karen/あけみ <karen@akemi.ai>
+Version: 116.1
 Installed-Size: 668
-Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
-Conflicts: net.angelxwind.appsyncunified
-Replaces: net.angelxwind.appsyncunified
-Provides: appsync, net.angelxwind.appsyncunified
-Filename: debs/appsyncunified_116.0_arm64.deb
-Size: 49472
-MD5sum: d6a31911e878b83e47c6525fa29ecef1
-Section: Tweaks
-Homepage: https://cydia.akemi.ai/
-Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
-Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
-Name: AppSync Unified
+Filename: debs/appsyncunified_116.1_iphoneos-arm64.deb
+Size: 77706
+MD5sum: a89748ab2388f6f6921a3a1732808bbe
+SHA1: dba5ce2e39fd2bb149f94750efa60a3b9e20eb78
+SHA256: 029de0bace218a414870d1faeb71ed8b1f81b219f2b9e1b60157cd3ea36915fd
 
-Package: ai.akemi.appsyncunified
-Version: 116.0
-Architecture: iphoneos-arm
-Maintainer: Karen/あけみ <karen@akemi.ai>
-Installed-Size: 636
-Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
-Conflicts: net.angelxwind.appsyncunified
-Replaces: net.angelxwind.appsyncunified
-Provides: appsync, net.angelxwind.appsyncunified
-Filename: debs/appsyncunified_116.0_arm.deb
-Size: 51658
-MD5sum: 536009a11dad57e48a5563224eaffaff
-Section: Tweaks
-Homepage: https://cydia.akemi.ai/
-Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
 Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Homepage: https://cydia.akemi.ai/
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Package: ai.akemi.appsyncunified
 Name: AppSync Unified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Architecture: iphoneos-arm
+Version: 116.2
+Installed-Size: 636
+Filename: debs/appsyncunified_116.2_iphoneos-arm.deb
+Size: 78580
+MD5sum: 4ecec5319346560a6355ccafd7f9826d
+SHA1: ee8fdded08ef778c625180d81fbe74a97988dba0
+SHA256: cd700c91f746cf3a58ac534d43d4ff8278ffb9b92683456649bbba431adfe76e
+
+Package: io.github.techbygage.glass27.cleardark
+Name: Glass27 Clear Dark
+Version: 2.2
+Architecture: iphoneos-arm
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.cleardark_2.2_iphoneos-arm.deb
+Size: 3476400
+MD5sum: be8abe77e4edb5eb9b67b2b4fd46a9ee
+SHA1: f366d928f2780357ab4d47b2bc0d8225ba2f0417
+SHA256: 6f7d8379d02a0b3d21a6e4a11a58f4c07442a6ebfbab7b0b239e7a9fb5085f37
+
+Package: io.github.techbygage.glass27.cleardark
+Name: Glass27 Clear Dark
+Version: 2.2
+Architecture: iphoneos-arm64
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.cleardark_2.2_iphoneos-arm64.deb
+Size: 3477282
+MD5sum: 49149a598c94d5db2473f6e645d475c0
+SHA1: 3ea86f82f6a6019cce47b9e3203e4aeca3131d59
+SHA256: 5de113c6293be3d1eba578727efd63bdb5c2c904c630ce464d7cf84ed5ba0e5c
+
+Package: io.github.techbygage.glass27.clearlight
+Name: Glass27 Clear Light
+Version: 2.2
+Architecture: iphoneos-arm
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.clearlight_2.2_iphoneos-arm.deb
+Size: 2667936
+MD5sum: 77adfb59fd23a39c370567eb0db81096
+SHA1: 9045f3658ca99d91e374e6016cedc7993074c19f
+SHA256: bb6fdad05086c506a8023e9d37b8a1f9a321701e7950b91dead40001f505e10e
+
+Package: io.github.techbygage.glass27.clearlight
+Name: Glass27 Clear Light
+Version: 2.2
+Architecture: iphoneos-arm64
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.clearlight_2.2_iphoneos-arm64.deb
+Size: 2668902
+MD5sum: daa501b581096c5e506b0cb8ab55c67c
+SHA1: 2cd708a03ec2988cd07b6aa7f07366a3f18813d8
+SHA256: 70fae229199d5f098a9d78af3bf563ae7eb5e6a536569f7d3a6a78c8b9d67e78
+
+Package: io.github.techbygage.glass27.dark
+Name: Glass27 Dark
+Version: 2.2
+Architecture: iphoneos-arm
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.dark_2.2_iphoneos-arm.deb
+Size: 4853794
+MD5sum: 40cb1bed2aac915d2c5d7009ef28ab8f
+SHA1: 010ac8c51100583440013c9efe4303b705a6d038
+SHA256: 15217eeb498b9ae5508316d191ebbc1fafa712b6b51283915d06d95aa92fd6f7
+
+Package: io.github.techbygage.glass27.dark
+Name: Glass27 Dark
+Version: 2.2
+Architecture: iphoneos-arm64
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27.dark_2.2_iphoneos-arm64.deb
+Size: 4854198
+MD5sum: 701d617686a8e312519a079323ab2087
+SHA1: 3733e3141b43567477e98c1081fa5a185232d145
+SHA256: f9c14d0c9779b0b0ae64b0e27dbd08012036bb33f0b02a56ad7188f64455dabf
+
+Package: io.github.techbygage.glass27
+Name: Glass27 Light
+Version: 2.2
+Architecture: iphoneos-arm
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27_2.2_iphoneos-arm.deb
+Size: 5009636
+MD5sum: be88c6720864c10aaa3b1775c9197a39
+SHA1: 8038870c53e0150d9f2cc5b3b1db35b57dcef3b3
+SHA256: 0ad296f12fa999956ca5a21654b73ae7e63fa9dcbe9f2193ab31cc62cf0a7637
+
+Package: io.github.techbygage.glass27
+Name: Glass27 Light
+Version: 2.2
+Architecture: iphoneos-arm64
+Section: Themes
+Author: TechByGage
+Maintainer: TechByGage
+Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
+Filename: debs/io.github.techbygage.glass27_2.2_iphoneos-arm64.deb
+Size: 5010236
+MD5sum: 2a1909b2753bc516fc4cde47ac773ae7
+SHA1: 356ebb0723e11777c841402fbc69d9c8732e6cd7
+SHA256: 3fdeb9107fd531df90e5d06a00115b6ed078c56d3db452232f6fd081893b9a3d
 
 Package: io.github.techbygage.swipebar
 Name: SwipeBar
@@ -51,116 +167,4 @@ Size: 31846
 MD5sum: 81b5a0bcb656bd847737434f9b4ee9bf
 SHA1: c124a0f7eeb60dec80f7e2ea242e781eab530749
 SHA256: b90ade96d86d97e6afe38e46f6f059c2defd82d7130bed2ef0776e6ca2cf387e
-
-Package: io.github.techbygage.glass27
-Name: Glass27 Light
-Version: 2.1
-Architecture: iphoneos-arm
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27_2.1_iphoneos-arm.deb
-Size: 5616608
-MD5sum: de760aad07673079268d74b6d1e8defd
-SHA1: 9e56219ebcb69c06886c0d762c41e1fda18923d6
-SHA256: 29728aca9347cd38ab093bbe9bd7ff8f56947481f420a68a737749999d39e9bd
-
-Package: io.github.techbygage.glass27
-Name: Glass27 Light
-Version: 2.1
-Architecture: iphoneos-arm64
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27_2.1_iphoneos-arm64.deb
-Size: 5617140
-MD5sum: 8806e846f5af426f5a2cb063728ac3a3
-SHA1: a8e1784e219acac908891dc5f2ac85fc9ee82407
-SHA256: 091253d54c1ace0714fe3b95ec5b9a38716e8e085e94189008013179d8658007
-
-Package: io.github.techbygage.glass27.dark
-Name: Glass27 Dark
-Version: 2.1
-Architecture: iphoneos-arm
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.dark_2.1_iphoneos-arm.deb
-Size: 5663540
-MD5sum: 524a54d918c558686545d66679934ff5
-SHA1: 161aced65a911ce099caaf5684627a8030751016
-SHA256: bd0edb61739a6c8e2875aeb43efac8edac8c49569c515768630ca7aa29db94ff
-
-Package: io.github.techbygage.glass27.dark
-Name: Glass27 Dark
-Version: 2.1
-Architecture: iphoneos-arm64
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.dark_2.1_iphoneos-arm64.deb
-Size: 5663882
-MD5sum: 9423f99545b4f2be5ac255c9d4afd530
-SHA1: 369bc32f9dfe6d8fd0636b38a579ba7746377ff6
-SHA256: effd808ce507dc648a778257d0cfc657a1aeecfa4d721a77295934e4ecd06f5c
-
-Package: io.github.techbygage.glass27.clearlight
-Name: Glass27 Clear Light
-Version: 2.1
-Architecture: iphoneos-arm
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.clearlight_2.1_iphoneos-arm.deb
-Size: 3307362
-MD5sum: 16fbcb065953910f136937c1eff62e55
-SHA1: 9ba7fd38faa5e16ae2a2b5737662b1201b296d6c
-SHA256: 0e4b028ff8aa81f2116724b4d25a4f6eb38a72b1b7c16881ee30982b8c44d62b
-
-Package: io.github.techbygage.glass27.clearlight
-Name: Glass27 Clear Light
-Version: 2.1
-Architecture: iphoneos-arm64
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Clear Light glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.clearlight_2.1_iphoneos-arm64.deb
-Size: 3308296
-MD5sum: 582c8b5e71c063fdf28af9cb964ca9a1
-SHA1: cac2fce2100c93e7675b0489396997a843296f10
-SHA256: 49b4cc10e9450fc0b4a4c231ee22ca1333072d0213a25af263ab3c1acd993b3e
-
-Package: io.github.techbygage.glass27.cleardark
-Name: Glass27 Clear Dark
-Version: 2.1
-Architecture: iphoneos-arm
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.cleardark_2.1_iphoneos-arm.deb
-Size: 4472862
-MD5sum: a8b8a4cadcee1214276d2db727315fe6
-SHA1: 92e0f3d74e9fd2823b3ed144ee65c0317302da04
-SHA256: a835b355d780fc9de5cefdf28f1ecd6a83de1ee5cc9d8e1f36a954d7595845c0
-
-Package: io.github.techbygage.glass27.cleardark
-Name: Glass27 Clear Dark
-Version: 2.1
-Architecture: iphoneos-arm64
-Section: Themes
-Author: TechByGage
-Maintainer: TechByGage
-Description: Clear Dark glass icon theme. Needs WinterBoard, SnowBoard or another theme engine.
-Filename: debs/io.github.techbygage.glass27.cleardark_2.1_iphoneos-arm64.deb
-Size: 4473724
-MD5sum: 959534af23767b347bf3d00accf4e7f0
-SHA1: ddaaa6e43ea47176b9e348a54335750753af0af0
-SHA256: e4b16046b3e9845a49e5bb9d1fc7cc2ae72fd0db343a238e892682550e935264
 
